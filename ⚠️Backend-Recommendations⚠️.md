@@ -19,6 +19,8 @@ There are many improvements both performance and functionality with Rails 6. If 
 5. Document the API preferably in the README or in a separate markdown file eg `docs/api.md`
 This is important as upgrading the libraries and ruby versions have seem to effected the json parsing or serialisation in the app (more info below). There is a recommendation to build a new mobile app in react native so knowing the API and its response data is super important here.
 
+6. Then the rest .. ie `bundle update`
+
 ## Note Regarding Upgrading
 There is a PR which is a WIP https://github.com/JilaFramework/jila-backend/pull/9
 This needs some test fixing as the serialisation of the API data has changed. This would break our app which is why we have left it for now. But this should get you part way there.
