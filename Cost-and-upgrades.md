@@ -11,3 +11,8 @@ The total cost associated with Heroku is:
 | **Total**           | **$5/month** |
 
 To upgrade the Bucketeer instance, go the `Resources` page, click on the button on the very right of the Bucketeer row, then select `Modify Plan`.
+
+![heroku resources 1](img/heroku-1.png)
+
+
+![heroku resources 2](img/heroku-2.png)
