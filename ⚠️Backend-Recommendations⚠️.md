@@ -30,3 +30,11 @@ There is some advice on [Upgrading Rails Versions](https://guides.rubyonrails.or
 
 ### How much time should this take?
 Well as always it depends right.. As long as things are straight forward it shouldn't take more than a few days at most a week for a dev pair to upgrade / test / document / set up Ci and dependabot auto upgrades. Remember you don't have to go to all the latest versions if you're stuck in a rabbit hole.. Use common sense.
+
+## Data pipeline recommendation
+1. It is recommended to re-engineer seeds.rb (the data population script) to make it cleaner and easier to maintain. Ideally, there should be a rake task to take a .csv file and does the database import (which should take care of all database handlings). Seeds.rb should only concern about the data transformation logic (from Lexique to .csv format). 
+
+It will result in cleaner separation of concerns, and support better debugging and inspectiing of data. 
+
+## Other data recommendations
+We suggest how a "similar" words functionality may work. We can quite feasibly use Natural Language Processing (such as Word2Vec, or word embeddings) to determine which other words are similar to a given word. From then, we can engineer the database and frontend/backend to add extra columns to support the "Find similar word" feature. 
