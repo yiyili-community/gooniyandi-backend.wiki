@@ -7,6 +7,10 @@ The original repository was created about 6 years ago. Since then there has been
 1. Rewrite the App in React Native.  
 This would be useful to have a UX designer to create apps icons and assets as that can be hard for devs to source freely off the internet.
 
+2. When rewriting the app focus on the dictionary functionality as the main feature.
+
+There are some other features in the app like word of the day and a games feature. These may or may not be used very much. 
+
 ## Considerations
 When the rewrite happens it needs to ensure that it is fully functional offline. Eg, download the app online, download the assets (or db?) and ensure that of there is no subsequent internet connection it can function with what it has downloaded.
 
