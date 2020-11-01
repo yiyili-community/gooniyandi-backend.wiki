@@ -19,7 +19,7 @@ There are many improvements both performance and functionality with Rails 6. If 
 5. Document the API preferably in the README or in a separate markdown file eg `docs/api.md`
 This is important as upgrading the libraries and ruby versions have seem to effected the json parsing or serialisation in the app (more info below). There is a recommendation to build a new mobile app in react native so knowing the API and its response data is super important here.
 
-6. Then the rest .. ie `bundle update`
+6. Update the rest of the dependencies .. ie `bundle update`
 
 7. Create a runbook on how to deploy to Heroku or add a script with the commands to deploy to Heroku. Using Heroku is fairly simple and should be the preferred option for the backend.
 
