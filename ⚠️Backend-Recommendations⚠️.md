@@ -21,6 +21,8 @@ This is important as upgrading the libraries and ruby versions have seem to effe
 
 6. Then the rest .. ie `bundle update`
 
+7. Create a runbook on how to deploy to Heroku or add a script with the commands to deploy to Heroku. Using Heroku is fairly simple and should be the preferred option for the backend.
+
 ## Note Regarding Upgrading
 There is a PR which is a WIP https://github.com/JilaFramework/jila-backend/pull/9
 This needs some test fixing as the serialisation of the API data has changed. This would break our app which is why we have left it for now. But this should get you part way there.
